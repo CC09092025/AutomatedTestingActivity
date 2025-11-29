@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AutomatedTestingActivity.Test/AutomatedTestingActivity.Test.csproj" />
+  <Project Path="AutomatedTestingActivity/AutomatedTestingActivity.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
